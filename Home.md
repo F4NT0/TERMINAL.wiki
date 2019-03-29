@@ -1,1 +1,10 @@
-Welcome to the Shell-Informations wiki!
+
+
+
+
+
+
+
+
+
+ls
