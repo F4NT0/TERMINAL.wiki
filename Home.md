@@ -1,7 +1,1 @@
-:white-check-mark:
-
-:octocat:
-
-:Teste:
-
-:try:
+<img src="imagens/selo_fanto.png">
